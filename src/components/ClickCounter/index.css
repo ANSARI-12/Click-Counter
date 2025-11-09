@@ -1,0 +1,37 @@
+/* Write your CSS here */
+.container {
+  background-color: #f1f5f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.heading {
+  color: #2d3a35;
+  font-family: 'Roboto';
+}
+p {
+  font-family: 'Roboto';
+}
+span {
+  color: #c20a72;
+}
+.button {
+  background-color: #007bff;
+  color: #ffffff;
+  font-family: 'Roboto';
+  border: none;
+  height: 25px;
+  width: 80px;
+  border-radius: 3px;
+}
+@media screen and (min-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
